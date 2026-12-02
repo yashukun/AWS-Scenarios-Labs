@@ -1,0 +1,20 @@
+region       = "us-east-1"
+name_prefix  = "acme-genai"
+owner        = "platform-team"
+state_bucket = "acme-genai-tfstate-<ACCOUNT_ID>"
+
+# Phase 4: model and guardrail
+model_id                = "amazon.nova-micro-v1:0" # must be in endpoints' approved_model_ids
+guardrail_name          = "acme-hr-guardrail"
+content_filter_strength = "HIGH"
+grounding_threshold     = 0.75
+relevance_threshold     = 0.5
+
+# Phase 5: Lambda and API
+lambda_memory_mb            = 256
+lambda_timeout_seconds      = 30
+lambda_reserved_concurrency = null # see variables.tf before setting this on a new account
+log_retention_days          = 14
+stage_name                  = "prod"
+throttle_rate_limit         = 2
+throttle_burst_limit        = 5

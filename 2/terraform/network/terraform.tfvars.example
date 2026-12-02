@@ -1,0 +1,9 @@
+region      = "us-east-1"
+name_prefix = "acme-genai"
+owner       = "platform-team"
+
+vpc_cidr = "10.20.0.0/16"
+private_subnets = {
+  a = "10.20.1.0/24" # interface endpoints live here (1 AZ = lowest cost)
+  b = "10.20.2.0/24" # Lambda runs in both AZs
+}

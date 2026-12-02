@@ -1,0 +1,16 @@
+region      = "us-east-1"
+name_prefix = "acme-genai"
+owner       = "platform-team"
+
+# 🅰️ standalone: false (creates a trail). 🅱️ on top of Lab 1: true (the org trail covers it).
+landing_zone = false
+
+invocation_log_retention_days  = 14
+invocation_log_expiration_days = 30
+cloudtrail_expiration_days     = 90
+
+# false = destroy refuses to delete log buckets that still hold logs (safe default).
+force_destroy = false
+
+dashboard_model_id = "amazon.nova-micro-v1:0"
+stage_name         = "prod"

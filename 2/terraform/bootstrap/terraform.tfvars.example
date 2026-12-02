@@ -1,0 +1,8 @@
+region      = "us-east-1"
+name_prefix = "acme-genai"
+owner       = "platform-team"
+
+# 🅰️ standalone: create a $10/month budget. 🅱️ on top of Lab 1: set true (Lab 1's budget covers it).
+landing_zone     = false
+budget_limit_usd = 10
+budget_emails    = ["you@example.com"]

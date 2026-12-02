@@ -1,0 +1,13 @@
+region       = "us-east-1"
+name_prefix  = "acme-genai"
+owner        = "platform-team"
+state_bucket = "acme-genai-tfstate-<ACCOUNT_ID>"
+
+endpoint_azs = ["a"] # each extra AZ adds $0.01/hour per endpoint
+
+approved_model_ids = [
+  "amazon.nova-micro-v1:0",
+  "amazon.nova-lite-v1:0",
+]
+
+restrict_execute_api_to_account = true

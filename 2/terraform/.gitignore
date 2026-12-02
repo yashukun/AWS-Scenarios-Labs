@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+
+# Lambda package built by the app stack
+.build/
+
+# Real values (emails, account IDs, bucket) stay local: commit only the *.example files
+*.tfvars
+backend.hcl
+!*.example
